@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dark Russia Roleplay</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#090909;
+color:white;
+}
+
+header{
+position:sticky;
+top:0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#111;
+border-bottom:2px solid red;
+z-index:1000;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+color:red;
+text-shadow:0 0 15px red;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+transition:.3s;
+}
+
+nav a:hover{
+color:red;
+}
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url("https://images.unsplash.com/photo-1542751110-97427bbecf20?w=1600");
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:60px;
+color:red;
+text-shadow:0 0 20px red;
+}
+
+.hero p{
+margin-top:15px;
+font-size:22px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:15px 35px;
+background:red;
+color:white;
+text-decoration:none;
+border-radius:10px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+box-shadow:0 0 25px red;
+}
+
+.features{
+padding:70px 10%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#181818;
+padding:25px;
+border-radius:15px;
+text-align:center;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px red;
+}
+
+.card h2{
+color:red;
+margin-bottom:10px;
+}
+
+footer{
+background:#111;
+padding:20px;
+text-align:center;
+margin-top:40px;
+}
+</style>
+
+</head>
+
+<body>
+<div id="loader" style="position:fixed;top:0;left:0;width:100%;height:100%;background:#000;display:flex;justify-content:center;align-items:center;color:red;font-size:40px;z-index:9999;">
+DARK RUSSIA
+</div>
+
+<script>
+window.onload=function(){
+document.getElementById("loader").style.display="none";
+}
+</script>
+
+<header>
+
+<div class="logo">DARK RUSSIA</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Download</a>
+<a href="#">Rules</a>
+<a href="#">Discord</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>DARK RUSSIA ROLEPLAY</h1>
+
+<p>Your Story Begins Here</p>
+
+<a class="btn" href="https://www.mediafire.com/file/e39dejpsj6vbag3/DARK_RUSSIA.apk/file">Download Game</a>
+
+<a class="btn" href="https://discord.gg/vHcFSKZfZ">Join Discord</a>
+
+</section>
+<section class="features">
+
+<div class="card">
+<h2>🎮 Realistic Roleplay</h2>
+<p>Experience realistic gameplay with custom systems.</p>
+</div>
+
+<div class="card">
+<h2>💼 Custom Jobs</h2>
+<p>Police, EMS, Taxi, Mafia, Mechanic and many more.</p>
+</div>
+
+<div class="card">
+<h2>👨‍👩‍👧 Families</h2>
+<p>Create your own family and dominate the city.</p>
+</div>
+
+<div class="card">
+<h2>🚗 Premium Vehicles</h2>
+<p>Drive luxury, sports and classic vehicles.</p>
+</div>
+
+</section>
+
+<section style="padding:80px 10%;background:#111;text-align:center;">
+
+<h1 style="color:red;font-size:42px;">SERVER STATUS</h1>
+
+<div style="margin-top:30px;background:#181818;padding:30px;border-radius:15px;max-width:700px;margin:auto;">
+
+<h2 style="color:lime;">🟢 ONLINE</h2>
+
+<p style="font-size:22px;margin-top:15px;">
+Players Online
+</p>
+
+<h1 style="color:red;">127 / 500</h1>
+
+<p style="margin-top:15px;">
+IP: play.darkrussia.com
+</p>
+
+</div>
+
+</section>
+
+<section style="padding:80px 10%;">
+
+<h1 style="text-align:center;color:red;font-size:42px;">
+LATEST NEWS
+</h1>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;margin-top:40px;">
+
+<div class="card">
+<h2>🔥 Grand Opening</h2>
+<p>Join today and receive exclusive starter rewards.</p>
+</div>
+
+<div class="card">
+<h2>🚗 Update 2.0</h2>
+<p>New vehicles, new jobs and better optimization.</p>
+</div>
+
+<div class="card">
+<h2>🎉 Weekly Events</h2>
+<p>Participate every weekend and win amazing prizes.</p>
+</div>
+
+</div>
+
+</section>
+<!-- STAFF TEAM -->
+
+<section style="padding:80px 10%;background:#101010;">
+
+<h1 style="text-align:center;color:red;font-size:42px;">OUR STAFF</h1>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;margin-top:40px;">
+
+<div class="card">
+<h2>👑 Founder</h2>
+<p>Dark Russia Team</p>
+</div>
+
+<div class="card">
+<h2>🛠 Developers</h2>
+<p>Professional Development Team</p>
+</div>
+
+<div class="card">
+<h2>🛡 Administration</h2>
+<p>24/7 Active Staff Support</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- GAME FEATURES -->
+
+<section style="padding:80px 10%;">
+
+<h1 style="text-align:center;color:red;font-size:42px;">
+GAME FEATURES
+</h1>
+
+<div class="features">
+
+<div class="card">🚓 Police RP</div>
+
+<div class="card">🚑 EMS System</div>
+
+<div class="card">🏠 Houses</div>
+
+<div class="card">🚗 Premium Cars</div>
+
+<div class="card">💼 Jobs</div>
+
+<div class="card">👨‍👩‍👧 Families</div>
+
+<div class="card">🏦 Businesses</div>
+
+<div class="card">🎁 Daily Rewards</div>
+
+</div>
+
+</section>
+
+<!-- JOIN COMMUNITY -->
+
+<section style="padding:80px 10%;background:#111;text-align:center;">
+
+<h1 style="color:red;font-size:42px;">
+JOIN OUR COMMUNITY
+</h1>
+
+<p style="margin:20px 0;font-size:20px;">
+Play with hundreds of players and build your own story.
+</p>
+
+<a class="btn" href="https://discord.gg/vHcFSKZfZ">
+Join Discord
+</a>
+
+<a class="btn" href="https://www.mediafire.com/file/e39dejpsj6vbag3/DARK_RUSSIA.apk/file">
+Download Game
+</a>
+
+</section>
+
+<footer>
+
+<p>© 2026 Dark Russia Roleplay</p>
+
+<p style="margin-top:10px;">
+Made with ❤️ by Dark Russia Development Team
+</p>
+
+</footer>
+
+</body>
+</html>
